@@ -17,8 +17,6 @@ Live website
 
 © Sandline Films
 
-Full case study
-
 ## Overview
 
 Sandline is a fictional film agency based in Doha. I took it from a written brand and website brief to a deployed, bilingual site, then made a launch reel and a week of social content around it.

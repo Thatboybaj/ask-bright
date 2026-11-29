@@ -15,8 +15,6 @@ An embeddable AI assistant that answers visitor questions only from a company’
 
 © LeadPilot
 
-Full case study
-
 ## Overview
 
 LeadPilot sits on a company’s website as a small chat widget. Visitors ask about pricing, features or security, and it answers from approved pages, cites the source, then moves into a short qualification flow. Every lead, transcript and score lands in the dashboard.

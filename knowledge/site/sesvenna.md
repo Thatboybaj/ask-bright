@@ -17,8 +17,6 @@ Live website
 
 © Sesvenna
 
-Full case study
-
 ## Overview
 
 Sesvenna is a premium Framer template for architecture, landscape and interior practices, available on the Framer Marketplace . It started with a brief I set myself: design a site for a studio that only builds where the weather decides. Alpine sites, short build windows and snow loads that shape every decision.

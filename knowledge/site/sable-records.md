@@ -17,8 +17,6 @@ Live website
 
 © Sable Records
 
-Full case study
-
 ## Overview
 
 Sable Records (SBL.) is a premium Framer template for independent record labels, artist collectives and music imprints, available on the Framer Marketplace . It is dark and editorial by design: oversized serif type, catalogue numbers and full-bleed photography put the records first and keep the interface out of the way.

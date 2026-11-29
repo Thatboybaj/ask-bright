@@ -17,8 +17,6 @@ Live website
 
 © Verdant
 
-Full case study
-
 ## Overview
 
 Verdant is a website template for AI studios, venture builders, product agencies and consultancies. It turns a studio’s thesis, ventures and thinking into a site that feels confident and editorial instead of another dark AI landing page.

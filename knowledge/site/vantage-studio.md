@@ -17,8 +17,6 @@ Live website
 
 © Vantage Studio
 
-Full case study
-
 ## Overview
 
 This project involved designing and building a bold, elegant website for a modern design studio focused on brand and digital systems.

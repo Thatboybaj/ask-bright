@@ -17,8 +17,6 @@ Try it live
 
 © Ask Bright
 
-Full case study
-
 ## Overview
 
 Ask Bright lets visitors ask questions about my projects, skills and services. Every answer is drawn from my real project write-ups, with links to the sources it used.

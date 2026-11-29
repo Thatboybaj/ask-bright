@@ -15,8 +15,6 @@ An agent that finds companies worth contacting, builds a cited research dossier 
 
 © ProspectPilot
 
-Full case study
-
 ## Overview
 
 ProspectPilot follows one rule: research first, evidence second, outreach last. It discovers companies from permitted sources, maps a decision-maker, and drafts an email that refers only to things it actually observed.

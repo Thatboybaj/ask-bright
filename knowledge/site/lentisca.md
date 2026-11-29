@@ -17,8 +17,6 @@ Live website
 
 © Lentisca
 
-Full case study
-
 ## About this project
 
 Lentisca is a rebuild, not an original concept. I recreated an existing brand idea as a learning project to push my front-end skills: 3D in the browser, physics, and motion that responds to scroll. The design direction comes from the original; the code is my own.
