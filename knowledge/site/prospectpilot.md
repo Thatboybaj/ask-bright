@@ -51,8 +51,6 @@ A full mock mode (embedded Postgres, mock LLM, sandbox mailbox) so the whole sys
 
 TypeScript, Next.js, Postgres on Supabase, DeepSeek with Anthropic and OpenAI adapters, Gmail OAuth, Vercel and a containerised worker.
 
-Outcome
-
 A TypeScript monorepo with a Next.js dashboard and a background worker. It researches, scores, writes and sends in controlled sequences. I use it for my own prospecting in architecture and real estate.
 
 LeadPilot
