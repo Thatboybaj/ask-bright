@@ -13,7 +13,11 @@ Web design & dev
 
 A minimal portfolio built on clarity, structure and bold typography, letting intentional work speak with confidence.
 
+Live website
+
 © Alex Laurent
+
+Full case study
 
 ## Overview
 
@@ -177,6 +181,8 @@ Challenge
 
 Process
 
+Outcome
+
 Visual system breakdown
 
 The structure emphasizes thinking, not just visuals.
@@ -210,6 +216,8 @@ It proves that minimalism isn’t about removing elements — it’s about remov
 The result is a portfolio that feels calm, confident, and deliberate.
 
 A stronger personal brand presence and a portfolio that feels designed, not templated, with clear separation between identity and work.
+
+Read full casestudy
 
 Vantage Studio
 

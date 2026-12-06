@@ -11,6 +11,8 @@ Web design & dev
 
 A permanent digital archive for a writer and systems thinker, housing 75 essays behind a custom email gate.
 
+Live website
+
 © Stella Talverdi
 
 ## Overview
@@ -73,4 +75,4 @@ Full scope delivered on budget in two weeks: 75 essay pages, a custom email gate
 
 C.Black
 
-Tenuta Palmeri
+Arlow
