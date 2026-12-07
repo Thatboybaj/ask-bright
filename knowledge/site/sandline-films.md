@@ -13,11 +13,7 @@ Brand, Web design, Development, Motion
 
 A concept film agency in Doha that shoots brand, tourism and documentary work across Qatar. I wrote the brief, designed the brand and built the site in English and Arabic, with films managed in a headless CMS.
 
-Live website
-
 © Sandline Films
-
-Full case study
 
 ## Overview
 
@@ -80,8 +76,6 @@ A site that behaves like a film
 A brand built on the line where sand meets sea: a setting-sun mark, gold on near-black, and blackletter display type that reads like an old film title card.
 
 An Astro site in English and Arabic (RTL) with seven film pages managed in Storyblok, GSAP and Lenis motion that borrows from the edit suite, and full reduced-motion support. Deployed on Vercel.
-
-Read full casestudy
 
 Sable Records
 
