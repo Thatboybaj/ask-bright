@@ -7,13 +7,25 @@ url: https://brightajiboye.com/work/sandline-films
 
 Bilingual cinematic website for a Doha film agency
 
+Year
+
+'26
+
+Client
+
 Sandline Films (self initiated)
+
+Role
 
 Brand, Web design, Development, Motion
 
 A concept film agency in Doha that shoots brand, tourism and documentary work across Qatar. I wrote the brief, designed the brand and built the site in English and Arabic, with films managed in a headless CMS.
 
+Live website
+
 © Sandline Films
+
+Full case study
 
 ## Overview
 
@@ -77,6 +89,12 @@ A brand built on the line where sand meets sea: a setting-sun mark, gold on near
 
 An Astro site in English and Arabic (RTL) with seven film pages managed in Storyblok, GSAP and Lenis motion that borrows from the edit suite, and full reduced-motion support. Deployed on Vercel.
 
+Read full casestudy
+
+Previous project
+
 Sable Records
+
+Next project
 
 Lentisca
