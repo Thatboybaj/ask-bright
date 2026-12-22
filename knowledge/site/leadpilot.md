@@ -7,23 +7,13 @@ url: https://brightajiboye.com/work/leadpilot
 
 AI Sales Assistant
 
-Year
-
-'26
-
-Client
-
 Personal product
-
-Role
 
 AI engineering & design
 
 An embeddable AI assistant that answers visitor questions only from a company’s published content, qualifies them one question at a time, and captures contact details only after explicit consent. It comes with an operator dashboard for leads, conversations and knowledge.
 
 © LeadPilot
-
-Full case study
 
 ## Overview
 
@@ -63,16 +53,8 @@ Overview with grounded-answer rate and unanswered questions, a lead inbox with s
 
 Python, FastAPI, SQLAlchemy, Postgres with pgvector, React and Vite, Stripe for billing, and a Shadow DOM widget. Deployed on Vercel.
 
-Outcome
-
 A FastAPI backend, a drop-in widget that works on any site and a React dashboard. Answers are grounded and cited, leads are scored by a rules engine you can read, and a person can take over any conversation.
 
-Read full casestudy
-
-Previous project
-
 ProspectPilot
-
-Next project
 
 Verdant
