@@ -7,13 +7,25 @@ url: https://brightajiboye.com/work/poche
 
 Architecture Studio Template
 
+Year
+
+'26
+
+Client
+
 Template product
 
-Web design & dev
+Role
+
+Web Design & Dev
 
 A dark, tactile Framer template for architecture studios, with stencil type, tracing-paper sheets and a project CMS that drives the whole site.
 
+Live website
+
 © Poché
+
+Full case study
 
 ## Overview
 
@@ -113,8 +125,16 @@ Responsive layouts
 
 Live preview site
 
+Outcome
+
 A 10-page template with four CMS collections, four custom code components and a stencil-and-tracing-paper identity, responsive on desktop, tablet and phone.
 
+Read full casestudy
+
+Previous project
+
 Étage
+
+Next project
 
 Tenuta Palmeri
