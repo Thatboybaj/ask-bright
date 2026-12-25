@@ -7,25 +7,13 @@ url: https://brightajiboye.com/work/holt
 
 Furniture Brand and Store
 
-Year
-
-'26
-
-Client
-
 Concept
-
-Role
 
 Brand, Design, Development
 
 A furniture brand and online store built around one Kent woodland, told from the tree to the finished chair.
 
-Live website
-
 © Holt
-
-Full case study
 
 ## Overview
 
@@ -101,12 +89,6 @@ Shopify and Framer Commerce
 
 Claude
 
-Outcome
-
 A complete brand and a 10 page store: an engraved logo, live 3D furniture drawn in the browser, a CMS catalogue and a bag connected to Shopify checkout, on desktop, tablet and phone.
-
-Read full casestudy
-
-Next project
 
 Étage

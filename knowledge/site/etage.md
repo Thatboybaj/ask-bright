@@ -7,25 +7,13 @@ url: https://brightajiboye.com/work/etage
 
 Real Estate Developer Template
 
-Year
-
-'26
-
-Client
-
 Template product
-
-Role
 
 Web Design & Dev
 
 A Framer template for residential developers, where the page is the building and a live 3D stacking plan shows exactly which homes are left.
 
-Live website
-
 © Étage
-
-Full case study
 
 ## Overview
 
@@ -127,16 +115,8 @@ Responsive layouts
 
 Live preview site
 
-Outcome
-
 A 10-page template with five CMS collections, 72 sample homes, a drag-to-turn 3D stacking plan and custom code components, responsive on desktop, laptop, tablet and phone.
 
-Read full casestudy
-
-Previous project
-
 Holt
-
-Next project
 
 Poché
